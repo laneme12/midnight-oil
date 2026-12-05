@@ -145,9 +145,9 @@ test('short-turnaround flag: night ending 07:00 into a day starting 07:00', () =
     name: 'Brutal flip',
     startDate: '2026-12-07',
     blocks: [
-        { type: 'night', days: 2, start: '19:00', end: '07:00' },
-        { type: 'day', days: 2, start: '07:00', end: '19:00' },
-        { type: 'off', days: 3 },
+      { type: 'night', days: 2, start: '19:00', end: '07:00' },
+      { type: 'day', days: 2, start: '07:00', end: '19:00' },
+      { type: 'off', days: 3 },
     ],
   };
   const flags = turnarounds(brutal, '2026-12-07', '2026-12-13');
@@ -165,9 +165,9 @@ test('short-turnaround flag: overlapping shifts are flagged as overlap', () => {
     name: 'Overlap',
     startDate: '2026-12-07',
     blocks: [
-        { type: 'night', days: 1, start: '19:00', end: '07:00' },
-        { type: 'day', days: 1, start: '06:00', end: '18:00' },
-        { type: 'off', days: 5 },
+      { type: 'night', days: 1, start: '19:00', end: '07:00' },
+      { type: 'day', days: 1, start: '06:00', end: '18:00' },
+      { type: 'off', days: 5 },
     ],
   };
   const flags = turnarounds(overlap, '2026-12-07', '2026-12-13');
@@ -190,9 +190,9 @@ test('no false flags: Panama and 4-on-3-off have no short turnarounds', () => {
     name: 'Brutal flip',
     startDate: '2026-12-07',
     blocks: [
-        { type: 'night', days: 2, start: '19:00', end: '07:00' },
-        { type: 'day', days: 2, start: '07:00', end: '19:00' },
-        { type: 'off', days: 3 },
+      { type: 'night', days: 2, start: '19:00', end: '07:00' },
+      { type: 'day', days: 2, start: '07:00', end: '19:00' },
+      { type: 'off', days: 3 },
     ],
   };
   const flags = turnarounds(brutal, '2026-12-07', '2026-12-13', 13);

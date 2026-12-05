@@ -1,0 +1,5 @@
+node_modules/
+midnight-oil.db
+midnight-oil.db-wal
+midnight-oil.db-shm
+.DS_Store

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Midnight Oil — Find your second wind</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header>
+  <h1>🕯️ Midnight Oil</h1>
+  <p class="tagline">Find your second wind.</p>
+  <p class="sub">A life planner for shift workers — your schedule, sleep, meals and bills, built around the shift you're actually on.</p>
+</header>
+
+<main>
+  <section id="demo" class="card">
+    <h2>Demo schedule</h2>
+    <p id="demo-user" class="muted">Loading…</p>
+    <div id="today" class="today"></div>
+    <h3>This week</h3>
+    <div id="week" class="week"></div>
+    <div id="turnarounds"></div>
+  </section>
+
+  <section class="card">
+    <h2>What shift am I on?</h2>
+    <p class="muted">Pick a pattern and a date — the engine works months ahead, because the pattern just keeps repeating.</p>
+    <form id="lookup">
+      <label>Pattern
+        <select id="preset"></select>
+      </label>
+      <label>Date
+        <input type="date" id="date" required>
+      </label>
+      <button type="submit">Check shift</button>
+    </form>
+    <div id="result" class="result"></div>
+  </section>
+
+  <section class="card">
+    <h2>Patterns built in</h2>
+    <ul id="presets" class="preset-list"></ul>
+    <p class="muted small">M1: scaffold + shift-pattern engine. Coming next (M2): sleep planner and your-day timeline.</p>
+  </section>
+</main>
+
+<footer>
+  <p class="muted small">Midnight Oil v0.1.0 (M1) · Local-first — your data lives in a SQLite file on this machine and nowhere else.</p>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>
